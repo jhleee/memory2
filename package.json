@@ -69,21 +69,21 @@
     "repo:check": "node scripts/check-repository.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/client": "^2.5.0",
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.5.0",
     "ajv": "^8.20.0",
     "better-sqlite3": "^12.0.0",
-    "jose": "^6.2.13",
+    "jose": "^6.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "tsx": "^4.20.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "description": "Persistent TRPG MCP platform with canonical world state, memory, GM notes and world time",
   "repository": {
